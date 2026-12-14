@@ -27,7 +27,7 @@
     <surefire.useModulePath>false</surefire.useModulePath>
     <nexus.staging.autoReleaseAfterClose>true</nexus.staging.autoReleaseAfterClose>
     <maven.compiler.release>17</maven.compiler.release>
-    <inject.version>12.7</inject.version>
+    <inject.version>12.8</inject.version>
     <spi.version>2.17</spi.version>
     <project.build.outputTimestamp>2026-12-09T19:55:09Z</project.build.outputTimestamp>
   </properties>
